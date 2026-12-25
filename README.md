@@ -5,9 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=680&lines=Full-stack+engineering+%C2%B7+Developer+platforms+%C2%B7+Applied+AI;Building+tools+that+teams+actually+use;Go+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Next.js" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=830&lines=Full-stack+engineering+%C2%B7+Developer+platforms+%C2%B7+Applied+AI;Building+tools+that+teams+actually+use;Go+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Next.js" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -20,7 +18,38 @@
 ## Stats
 
 <p align="center">
-  <img src="https://gh-stats.com/api/Akashdeep-Patra" width="420" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=Akashdeep-Patra&theme=dark&hide_border=true&background=0B1220&ring=34D399&fire=F59E0B&currStreakLabel=CBD5E1" width="49%" alt="streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Akashdeep-Patra&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Akashdeep-Patra&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Akashdeep-Patra&theme=github_dark" width="49%" alt="profile details" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1220&title_color=34D399&text_color=CBD5E1&icon_color=F59E0B" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&show_icons=true&include_all_commits=true&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=334155&icon_color=B45309" />
+    <img src="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1220&title_color=34D399&text_color=CBD5E1&icon_color=F59E0B" width="57%" alt="overview" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=34D399&text_color=CBD5E1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&layout=compact&langs_count=8&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=334155" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=34D399&text_color=CBD5E1" width="37%" alt="top langs" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Akashdeep-Patra&theme=github_dark&utcOffset=5.5" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Akashdeep-Patra&theme=github&utcOffset=5.5" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Akashdeep-Patra&theme=github_dark&utcOffset=5.5" width="48%" alt="commits by hour" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Akashdeep-Patra&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Akashdeep-Patra&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Akashdeep-Patra&theme=github_dark" width="48%" alt="top commit languages" />
+  </picture>
 </p>
 
 ## Contribution activity
@@ -28,7 +57,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akashdeep-Patra/Akashdeep-Patra/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akashdeep-Patra/Akashdeep-Patra/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Akashdeep-Patra/Akashdeep-Patra/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Akashdeep-Patra/Akashdeep-Patra/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 ## Projects
@@ -73,7 +102,7 @@ Live demos: [inkflow](https://inkflowstudion.inkflowstudio.workers.dev) · [data
 ## Writing
 
 <p align="center">
-  <img src="https://gitshine.com/posts?devto=mr_mornin_star" width="840" alt="latest posts" />
+  <img src="https://gitshine.com/posts?devto=mr_mornin_star" width="100%" alt="latest posts" />
 </p>
 
 Popular: [Virtualizing large lists in React](https://dev.to/mr_mornin_star/virtualizing-large-lists-in-react) · [TypeScript generics that actually help](https://dev.to/mr_mornin_star/typescript-generics-that-actually-help) · [TypeScript for React devs](https://dev.to/mr_mornin_star/typescript-for-react-devs)
@@ -83,33 +112,7 @@ All 12 posts on [Dev.to](https://dev.to/mr_mornin_star).
 ## Signals
 
 <p align="center">
-  <img src="https://gitshine.com/card/Akashdeep-Patra.svg" width="840" alt="GitShine card" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1220&title_color=34D399&text_color=CBD5E1&icon_color=F59E0B" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&show_icons=true&include_all_commits=true&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=334155&icon_color=B45309" />
-    <img src="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1220&title_color=34D399&text_color=CBD5E1&icon_color=F59E0B" width="57%" alt="overview" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=34D399&text_color=CBD5E1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&layout=compact&langs_count=8&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=334155" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=34D399&text_color=CBD5E1" width="37%" alt="top langs" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Akashdeep-Patra&theme=github_dark&utcOffset=5.5" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Akashdeep-Patra&theme=github&utcOffset=5.5" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Akashdeep-Patra&theme=github_dark&utcOffset=5.5" width="48%" alt="commits by hour" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Akashdeep-Patra&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Akashdeep-Patra&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Akashdeep-Patra&theme=github_dark" width="48%" alt="top commit languages" />
-  </picture>
+  <img src="https://gitshine.com/card/Akashdeep-Patra.svg" width="100%" alt="GitShine card" />
 </p>
 
 ## Experience
