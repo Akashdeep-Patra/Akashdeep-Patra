@@ -84,18 +84,18 @@ Notes on frontend systems, TypeScript, React internals, and developer tooling on
 
 <p align="center">
   <a href="https://github.com/Akashdeep-Patra">
-    <img src="https://gitshine.com/card/Akashdeep-Patra.svg" width="840" alt="Akashdeep Patra's GitHub stats: 2,361 contributions since 2016, 1,678 in the last year, streaks, stars, and a TypeScript-led language split" />
+    <img src="https://gitshine.com/card/Akashdeep-Patra.svg" width="840" alt="Live GitHub stats card: contributions since 2016, contributions this year, streaks, stars, and top languages" />
   </a>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;rank_icon=github&amp;custom_title=GitHub%20overview&amp;bg_color=0B1220&amp;title_color=34D399&amp;text_color=CBD5E1&amp;icon_color=F59E0B&amp;border_color=1E293B" />
-    <img height="190" src="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;rank_icon=github&amp;custom_title=GitHub%20overview&amp;bg_color=FFFFFF&amp;title_color=0F766E&amp;text_color=334155&amp;icon_color=B45309&amp;border_color=CBD5E1" alt="GitHub overview: commits, pull requests, issues, and stars" />
+    <img width="57%" src="https://github-stats-extended.vercel.app/api?username=Akashdeep-Patra&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;rank_icon=github&amp;custom_title=GitHub%20overview&amp;bg_color=FFFFFF&amp;title_color=0F766E&amp;text_color=334155&amp;icon_color=B45309&amp;border_color=CBD5E1" alt="GitHub overview: commits, pull requests, issues, and stars" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;custom_title=Most%20used%20languages&amp;bg_color=0B1220&amp;title_color=34D399&amp;text_color=CBD5E1&amp;border_color=1E293B" />
-    <img height="190" src="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;custom_title=Most%20used%20languages&amp;bg_color=FFFFFF&amp;title_color=0F766E&amp;text_color=334155&amp;border_color=CBD5E1" alt="Most used languages across public repositories" />
+    <img width="37%" src="https://github-stats-extended.vercel.app/api/top-langs?username=Akashdeep-Patra&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;custom_title=Most%20used%20languages&amp;bg_color=FFFFFF&amp;title_color=0F766E&amp;text_color=334155&amp;border_color=CBD5E1" alt="Most used languages across public repositories" />
   </picture>
 </p>
 
