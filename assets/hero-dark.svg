@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Akashdeep Patra — Senior Software Engineer</title>
+  <desc id="desc">Hero banner for Akashdeep Patra, Senior Software Engineer in Bengaluru. Frontend architecture, developer platforms and applied AI. 7+ years in production engineering, 500+ pull requests at Uber with 400+ reviews, and 140 million observability events per month.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.30"/>
+    </pattern>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip"><rect x="852" y="78" width="364" height="206" rx="16"/></clipPath>
+  </defs>
+
+  <!-- canvas -->
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <ellipse cx="1070" cy="70" rx="380" ry="240" fill="url(#glowA)"/>
+  <ellipse cx="180" cy="380" rx="360" ry="190" fill="url(#glowB)"/>
+
+  <!-- left: identity -->
+  <circle cx="78" cy="75" r="5" fill="#34D399"/>
+  <circle cx="78" cy="75" r="10" fill="none" stroke="#34D399" stroke-opacity="0.35"/>
+  <text x="98" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2.2" fill="#34D399">SENIOR SOFTWARE ENGINEER <tspan fill="#94A3B8"> / </tspan> BENGALURU, IN</text>
+
+  <text x="70" y="166" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-2.5" fill="#F8FAFC">Akashdeep Patra</text>
+
+  <text x="74" y="208" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#94A3B8">Frontend architecture · Developer platforms · Applied AI</text>
+
+  <rect x="74" y="238" width="640" height="1.5" rx="1" fill="url(#rule)"/>
+
+  <!-- stats -->
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="74" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#F8FAFC">7+ <tspan font-size="18" font-weight="500">yrs</tspan></text>
+    <text x="74" y="312" font-size="13.5" fill="#94A3B8">in production engineering</text>
+
+    <rect x="292" y="264" width="1" height="50" fill="#1E293B"/>
+    <text x="316" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#F8FAFC">500+ <tspan font-size="18" font-weight="500">PRs</tspan></text>
+    <text x="316" y="312" font-size="13.5" fill="#94A3B8">at Uber · 400+ reviews</text>
+
+    <rect x="552" y="264" width="1" height="50" fill="#1E293B"/>
+    <text x="576" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#F8FAFC">140M</text>
+    <text x="576" y="312" font-size="13.5" fill="#94A3B8">observability events / month</text>
+  </g>
+
+  <!-- right: terminal card -->
+  <g>
+    <rect x="860" y="86" width="364" height="206" rx="16" fill="#0B1322" fill-opacity="0.55"/>
+    <rect x="852" y="78" width="364" height="206" rx="16" fill="#0B1322" stroke="#1F2A3F" stroke-width="1.2"/>
+    <g clip-path="url(#cardClip)">
+      <rect x="852" y="78" width="364" height="34" fill="#111B2E"/>
+      <rect x="852" y="112" width="364" height="1" fill="#1F2A3F"/>
+      <circle cx="874" cy="95" r="4.5" fill="#334155"/>
+      <circle cx="890" cy="95" r="4.5" fill="#334155"/>
+      <circle cx="906" cy="95" r="4.5" fill="#334155"/>
+      <text x="1196" y="99" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">~/akashdeep — zsh</text>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5">
+      <text x="874" y="140"><tspan fill="#F59E0B">$</tspan><tspan fill="#F8FAFC"> whoami</tspan></text>
+      <text x="874" y="162" fill="#94A3B8">senior software engineer @ Uber</text>
+      <text x="874" y="192"><tspan fill="#F59E0B">$</tspan><tspan fill="#F8FAFC"> cat focus.txt</tspan></text>
+      <text x="874" y="214" fill="#94A3B8">frontend architecture · design systems</text>
+      <text x="874" y="234" fill="#94A3B8">observability · applied AI tooling</text>
+      <text x="874" y="254" fill="#94A3B8">open source: memory · mcp</text>
+      <rect x="874" y="263" width="8" height="2" rx="1" fill="#34D399"/>
+    </g>
+  </g>
+
+  <!-- bottom-right signal ticks -->
+  <g><rect x="900" y="327" width="7" height="3" rx="2" fill="#34D399" opacity="0.37"/><rect x="913" y="325" width="7" height="5" rx="2" fill="#34D399" opacity="0.44"/><rect x="926" y="326" width="7" height="4" rx="2" fill="#34D399" opacity="0.40"/><rect x="939" y="323" width="7" height="7" rx="2" fill="#34D399" opacity="0.52"/><rect x="952" y="324" width="7" height="6" rx="2" fill="#34D399" opacity="0.48"/><rect x="965" y="321" width="7" height="9" rx="2" fill="#34D399" opacity="0.60"/><rect x="978" y="325" width="7" height="5" rx="2" fill="#34D399" opacity="0.44"/><rect x="991" y="322" width="7" height="8" rx="2" fill="#34D399" opacity="0.56"/><rect x="1004" y="319" width="7" height="11" rx="2" fill="#34D399" opacity="0.67"/><rect x="1017" y="323" width="7" height="7" rx="2" fill="#34D399" opacity="0.52"/><rect x="1030" y="324" width="7" height="6" rx="2" fill="#34D399" opacity="0.48"/><rect x="1043" y="320" width="7" height="10" rx="2" fill="#34D399" opacity="0.63"/><rect x="1056" y="317" width="7" height="13" rx="2" fill="#34D399" opacity="0.75"/><rect x="1069" y="321" width="7" height="9" rx="2" fill="#34D399" opacity="0.60"/><rect x="1082" y="323" width="7" height="7" rx="2" fill="#34D399" opacity="0.52"/><rect x="1095" y="318" width="7" height="12" rx="2" fill="#34D399" opacity="0.71"/><rect x="1108" y="322" width="7" height="8" rx="2" fill="#34D399" opacity="0.56"/><rect x="1121" y="324" width="7" height="6" rx="2" fill="#34D399" opacity="0.48"/><rect x="1134" y="326" width="7" height="4" rx="2" fill="#34D399" opacity="0.40"/><rect x="1147" y="322" width="7" height="8" rx="2" fill="#34D399" opacity="0.56"/><rect x="1160" y="320" width="7" height="10" rx="2" fill="#34D399" opacity="0.63"/><rect x="1173" y="323" width="7" height="7" rx="2" fill="#34D399" opacity="0.52"/><rect x="1186" y="325" width="7" height="5" rx="2" fill="#34D399" opacity="0.44"/><rect x="1199" y="321" width="7" height="9" rx="2" fill="#34D399" opacity="0.60"/><rect x="1212" y="324" width="7" height="6" rx="2" fill="#34D399" opacity="0.48"/><rect x="1225" y="326" width="7" height="4" rx="2" fill="#34D399" opacity="0.40"/></g>
+
+  <!-- corner marks -->
+  <path d="M 1236 24 h 20 M 1246 14 v 20" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 24 336 h 14 M 31 329 v 14" stroke="#94A3B8" stroke-width="1.2" stroke-linecap="round" opacity="0.45"/>
+</svg>
