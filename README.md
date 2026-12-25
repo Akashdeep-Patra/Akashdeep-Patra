@@ -119,7 +119,7 @@ All 12 posts on [Dev.to](https://dev.to/mr_mornin_star).
 
 | Role | Company | Years | Focus |
 |---|---|---|---|
-| Senior Software Engineer | Uber (via TCS) | 2023–2026 | Developer platform, 500+ PRs, 140M events/mo |
+| Senior Software Engineer | Uber | 2023–2026 | Developer platform, 500+ PRs, 140M events/mo |
 | Software Engineer | ShareChat | 2022–2023 | Ad-tech, 10 design docs, mentored 3 |
 | Software Engineer | Velotio | 2021–2022 | Healthcare SaaS |
 | Software Engineer | Goldman Sachs (via TCS) | 2019–2021 | Fintech |
